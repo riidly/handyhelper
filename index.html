@@ -1,0 +1,1056 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Premium home and business support services in the New River Valley, VA. Professional cleaning, laundry, errand running, and virtual assistant services.">
+    <meta name="keywords" content="cleaning services, laundry services, errand running, virtual assistant, Blacksburg VA, Christiansburg VA, Radford VA">
+    <meta name="theme-color" content="#b39359">
+    <title>Handy Helper Services, LLC | Premium Home & Business Support | New River Valley, VA</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --gold: #b39359;
+            --gold-dark: #967a48;
+            --navy: #2c3e50;
+            --navy-light: #34495e;
+            --cream: #fdfcf9;
+            --text: #333;
+            --light-gray: #f8f8f8;
+            --border: #e0e0e0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--cream);
+            color: var(--text);
+            line-height: 1.6;
+        }
+
+        /* Navigation */
+        nav {
+            position: sticky;
+            top: 0;
+            background: white;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            z-index: 1000;
+        }
+
+        .nav-container {
+            max-width: 1100px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 20px;
+        }
+
+        .nav-logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--gold);
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 30px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--navy);
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--gold);
+        }
+
+        .hamburger {
+            display: none;
+            flex-direction: column;
+            cursor: pointer;
+        }
+
+        .hamburger span {
+            width: 25px;
+            height: 3px;
+            background: var(--navy);
+            margin: 5px 0;
+            transition: 0.3s;
+        }
+
+        /* Header */
+        header {
+            background: white;
+            padding: 40px 20px;
+            text-align: center;
+            border-bottom: 3px solid var(--gold);
+        }
+
+        .logo-placeholder {
+            font-family: 'Playfair Display', serif;
+            font-size: 3rem;
+            color: var(--gold);
+            border: 4px solid var(--gold);
+            display: inline-block;
+            padding: 10px 25px;
+            margin-bottom: 10px;
+            border-radius: 8px;
+            transition: transform 0.3s;
+        }
+
+        .logo-placeholder:hover {
+            transform: scale(1.05);
+        }
+
+        .header-tagline {
+            color: var(--gold);
+            font-weight: bold;
+            letter-spacing: 2px;
+            font-size: 1.2rem;
+            margin-bottom: 5px;
+        }
+
+        .header-subtitle {
+            color: var(--navy);
+            font-size: 0.9rem;
+            margin-bottom: 10px;
+        }
+
+        .header-quote {
+            color: var(--gold);
+            font-style: italic;
+            font-size: 1rem;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(44, 62, 80, 0.8), rgba(44, 62, 80, 0.8)), url('https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&q=80&w=1000');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 120px 20px;
+            text-align: center;
+            animation: fadeIn 1s ease-in;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+
+        .hero h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.8rem;
+            margin-bottom: 20px;
+            font-weight: 700;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 20px;
+            opacity: 0.95;
+        }
+
+        .cta-button {
+            background-color: var(--gold);
+            color: white;
+            padding: 15px 40px;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 5px;
+            transition: all 0.3s;
+            display: inline-block;
+            margin-top: 20px;
+            border: 2px solid var(--gold);
+            cursor: pointer;
+            font-size: 1rem;
+        }
+
+        .cta-button:hover {
+            background-color: transparent;
+            color: var(--gold);
+            transform: translateY(-3px);
+            box-shadow: 0 5px 20px rgba(179, 147, 89, 0.4);
+        }
+
+        .cta-secondary {
+            background-color: transparent;
+            color: white;
+            border: 2px solid white;
+        }
+
+        .cta-secondary:hover {
+            background-color: white;
+            color: var(--navy);
+        }
+
+        /* Container */
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            padding: 60px 20px;
+        }
+
+        .section-title {
+            text-align: center;
+            font-family: 'Playfair Display', serif;
+            color: var(--navy);
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+            font-weight: 700;
+        }
+
+        .section-subtitle {
+            text-align: center;
+            color: var(--gold);
+            font-size: 1rem;
+            margin-bottom: 50px;
+            font-weight: 500;
+        }
+
+        /* Services Grid */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .service-card {
+            background: white;
+            padding: 35px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+            border-top: 5px solid var(--gold);
+            transition: all 0.3s;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .service-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, var(--gold), transparent);
+            opacity: 0;
+            transition: opacity 0.3s;
+            z-index: 0;
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+        }
+
+        .service-card:hover::before {
+            opacity: 0.05;
+        }
+
+        .service-card > * {
+            position: relative;
+            z-index: 1;
+        }
+
+        .service-icon {
+            font-size: 2.5rem;
+            color: var(--gold);
+            margin-bottom: 15px;
+        }
+
+        .service-card h3 {
+            color: var(--navy);
+            font-family: 'Playfair Display', serif;
+            margin-bottom: 15px;
+            border-bottom: 2px solid var(--gold);
+            padding-bottom: 12px;
+            font-size: 1.5rem;
+        }
+
+        .service-card ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .service-card li {
+            margin-bottom: 10px;
+            padding-left: 25px;
+            position: relative;
+            font-size: 0.95rem;
+        }
+
+        .service-card li::before {
+            content: "✦";
+            color: var(--gold);
+            position: absolute;
+            left: 0;
+            font-size: 1.2rem;
+        }
+
+        /* Why Choose Us */
+        .why-choose-section {
+            background: var(--light-gray);
+        }
+
+        .why-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-top: 50px;
+        }
+
+        .why-item {
+            text-align: center;
+        }
+
+        .why-icon {
+            font-size: 3rem;
+            color: var(--gold);
+            margin-bottom: 15px;
+        }
+
+        .why-item h4 {
+            color: var(--navy);
+            font-size: 1.3rem;
+            margin-bottom: 10px;
+            font-family: 'Playfair Display', serif;
+        }
+
+        .why-item p {
+            color: #666;
+            font-size: 0.95rem;
+        }
+
+        /* Testimonials */
+        .testimonials-section {
+            background: white;
+        }
+
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .testimonial-card {
+            background: var(--light-gray);
+            padding: 30px;
+            border-radius: 10px;
+            border-left: 4px solid var(--gold);
+            transition: all 0.3s;
+        }
+
+        .testimonial-card:hover {
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            transform: translateY(-5px);
+        }
+
+        .stars {
+            color: var(--gold);
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+        }
+
+        .testimonial-text {
+            color: var(--text);
+            font-style: italic;
+            margin-bottom: 15px;
+            line-height: 1.8;
+        }
+
+        .testimonial-author {
+            font-weight: bold;
+            color: var(--navy);
+            margin-bottom: 5px;
+        }
+
+        .testimonial-role {
+            font-size: 0.85rem;
+            color: var(--gold);
+        }
+
+        /* Contact Form */
+        .contact-section {
+            background: var(--light-gray);
+        }
+
+        .contact-container {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            color: var(--navy);
+            font-weight: 600;
+        }
+
+        input, textarea, select {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid var(--border);
+            border-radius: 5px;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1rem;
+            transition: border-color 0.3s;
+        }
+
+        input:focus, textarea:focus, select:focus {
+            outline: none;
+            border-color: var(--gold);
+            box-shadow: 0 0 10px rgba(179, 147, 89, 0.2);
+        }
+
+        textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .submit-btn {
+            background: var(--gold);
+            color: white;
+            padding: 15px 40px;
+            border: none;
+            border-radius: 5px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s;
+            width: 100%;
+            font-size: 1rem;
+        }
+
+        .submit-btn:hover {
+            background: var(--gold-dark);
+            transform: translateY(-2px);
+            box-shadow: 0 5px 20px rgba(179, 147, 89, 0.4);
+        }
+
+        .submit-btn:disabled {
+            background: #ccc;
+            cursor: not-allowed;
+            transform: none;
+        }
+
+        .form-message {
+            padding: 15px;
+            border-radius: 5px;
+            margin-top: 20px;
+            display: none;
+        }
+
+        .form-message.success {
+            background: #d4edda;
+            color: #155724;
+            border: 1px solid #c3e6cb;
+            display: block;
+        }
+
+        .form-message.error {
+            background: #f8d7da;
+            color: #721c24;
+            border: 1px solid #f5c6cb;
+            display: block;
+        }
+
+        /* Contact Bar */
+        .contact-bar {
+            background: var(--navy);
+            color: white;
+            text-align: center;
+            padding: 50px 20px;
+        }
+
+        .contact-bar h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2rem;
+            margin-bottom: 10px;
+        }
+
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+            margin-top: 30px;
+        }
+
+        .contact-info a {
+            color: var(--gold);
+            text-decoration: none;
+            font-size: 1.1rem;
+            font-weight: bold;
+            transition: all 0.3s;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .contact-info a:hover {
+            transform: scale(1.1);
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 30px 20px;
+            background: var(--navy-light);
+            color: white;
+            font-size: 0.9rem;
+        }
+
+        .footer-links {
+            margin-bottom: 15px;
+        }
+
+        .footer-links a {
+            color: var(--gold);
+            text-decoration: none;
+            margin: 0 15px;
+            transition: color 0.3s;
+        }
+
+        .footer-links a:hover {
+            color: white;
+        }
+
+        .social-links {
+            margin-top: 20px;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .social-links a {
+            color: var(--gold);
+            font-size: 1.5rem;
+            transition: all 0.3s;
+        }
+
+        .social-links a:hover {
+            color: white;
+            transform: scale(1.2);
+        }
+
+        /* Scroll to Top Button */
+        .scroll-to-top {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: var(--gold);
+            color: white;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s;
+            z-index: 999;
+            font-size: 1.5rem;
+        }
+
+        .scroll-to-top.active {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .scroll-to-top:hover {
+            background: var(--gold-dark);
+            transform: translateY(-5px);
+        }
+
+        /* Loading Animation */
+        .loading {
+            display: inline-block;
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: var(--gold);
+            margin: 0 3px;
+            animation: loading 1.4s infinite;
+        }
+
+        @keyframes loading {
+            0%, 100% { opacity: 0.3; }
+            50% { opacity: 1; }
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+
+            .hamburger {
+                display: flex;
+            }
+
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .section-title {
+                font-size: 2rem;
+            }
+
+            .form-row {
+                grid-template-columns: 1fr;
+            }
+
+            .contact-info {
+                gap: 15px;
+            }
+
+            .contact-info a {
+                font-size: 1rem;
+            }
+
+            .scroll-to-top {
+                width: 40px;
+                height: 40px;
+                font-size: 1.2rem;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .hero h1 {
+                font-size: 1.8rem;
+            }
+
+            .hero p {
+                font-size: 1rem;
+            }
+
+            .cta-button {
+                padding: 12px 30px;
+            }
+
+            .section-title {
+                font-size: 1.8rem;
+            }
+
+            .why-grid {
+                gap: 30px;
+            }
+
+            .services-grid {
+                gap: 20px;
+            }
+
+            .service-card {
+                padding: 25px;
+            }
+
+            .logo-placeholder {
+                font-size: 2rem;
+                padding: 8px 20px;
+            }
+
+            .nav-container {
+                padding: 10px 20px;
+            }
+
+            .nav-logo {
+                font-size: 1.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<!-- Navigation -->
+<nav>
+    <div class="nav-container">
+        <div class="nav-logo">🏠 Handy Helper</div>
+        <ul class="nav-links">
+            <li><a href="#services">Services</a></li>
+            <li><a href="#why-us">Why Us</a></li>
+            <li><a href="#testimonials">Testimonials</a></li>
+            <li><a href="#contact-form">Contact</a></li>
+        </ul>
+        <div class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </div>
+</nav>
+
+<!-- Header -->
+<header>
+    <div class="logo-placeholder">H</div>
+    <div class="header-tagline">HANDY HELPER</div>
+    <div class="header-subtitle">SERVICES, LLC</div>
+    <p class="header-quote">"Helping Hands for Busy Lives"</p>
+</header>
+
+<!-- Hero Section -->
+<section class="hero">
+    <h1>The Luxury of Time — Handled with Professional Care</h1>
+    <p>Serving the New River Valley: Blacksburg, Christiansburg, Radford, and beyond.</p>
+    <a href="tel:5403912267" class="cta-button">📞 Call for a Free Quote</a>
+    <a href="#contact-form" class="cta-button cta-secondary">✉️ Get in Touch</a>
+</section>
+
+<!-- Services Section -->
+<div class="container" id="services">
+    <h2 class="section-title">Our Premium Services</h2>
+    <p class="section-subtitle">Professional solutions tailored to your needs</p>
+    <div class="services-grid">
+        <!-- Cleaning -->
+        <div class="service-card">
+            <div class="service-icon">🧹</div>
+            <h3>Cleaning Services</h3>
+            <ul>
+                <li>Residential & Commercial</li>
+                <li>Deep Cleans & Maintenance</li>
+                <li>Move-in / Move-out</li>
+                <li>Clutter Cleanup</li>
+            </ul>
+        </div>
+        <!-- Laundry -->
+        <div class="service-card">
+            <div class="service-icon">👕</div>
+            <h3>Laundry Services</h3>
+            <ul>
+                <li>Pickup & Drop-off</li>
+                <li>Residential or Commercial</li>
+                <li>Fully Customizable Care</li>
+                <li>Detergent & Service Options</li>
+            </ul>
+        </div>
+        <!-- Errands -->
+        <div class="service-card">
+            <div class="service-icon">🛒</div>
+            <h3>Errand Running</h3>
+            <ul>
+                <li>Personal Shopping</li>
+                <li>Deliveries</li>
+                <li>Daily Task Support</li>
+                <li>Grocery & Supply Runs</li>
+            </ul>
+        </div>
+        <!-- Virtual Assistant -->
+        <div class="service-card">
+            <div class="service-icon">💻</div>
+            <h3>Virtual Assistant</h3>
+            <ul>
+                <li>Email & Calendar Management</li>
+                <li>Event Planning</li>
+                <li>Travel Coordination</li>
+                <li>Data Entry & Admin Support</li>
+            </ul>
+        </div>
+    </div>
+</div>
+
+<!-- Why Choose Us -->
+<div class="container why-choose-section" id="why-us">
+    <h2 class="section-title">Why Choose Handy Helper?</h2>
+    <p class="section-subtitle">Excellence in every detail</p>
+    <div class="why-grid">
+        <div class="why-item">
+            <div class="why-icon">✅</div>
+            <h4>Fully Licensed & Insured</h4>
+            <p>Complete peace of mind with full coverage and professional credentials</p>
+        </div>
+        <div class="why-item">
+            <div class="why-icon">⭐</div>
+            <h4>5-Star Reputation</h4>
+            <p>Trusted by hundreds of satisfied clients throughout the New River Valley</p>
+        </div>
+        <div class="why-item">
+            <div class="why-icon">🎯</div>
+            <h4>Customizable Services</h4>
+            <p>Flexible packages tailored specifically to your unique needs and budget</p>
+        </div>
+        <div class="why-item">
+            <div class="why-icon">🚀</div>
+            <h4>Quick & Reliable</h4>
+            <p>Fast response times and dependable service you can count on</p>
+        </div>
+        <div class="why-item">
+            <div class="why-icon">💼</div>
+            <h4>Professional Team</h4>
+            <p>Experienced, trained professionals committed to excellence</p>
+        </div>
+        <div class="why-item">
+            <div class="why-icon">🤝</div>
+            <h4>Personal Attention</h4>
+            <p>We treat every client like family with genuine care and respect</p>
+        </div>
+    </div>
+</div>
+
+<!-- Testimonials Section -->
+<div class="container" id="testimonials">
+    <h2 class="section-title">What Our Clients Say</h2>
+    <p class="section-subtitle">Real feedback from real customers</p>
+    <div class="testimonials-grid">
+        <div class="testimonial-card">
+            <div class="stars">★★★★★</div>
+            <p class="testimonial-text">"Handy Helper has been a lifesaver! They handle all my errands and laundry so I can focus on work. Absolutely professional and reliable."</p>
+            <div class="testimonial-author">Sarah Mitchell</div>
+            <div class="testimonial-role">Blacksburg, VA</div>
+        </div>
+        <div class="testimonial-card">
+            <div class="stars">★★★★★</div>
+            <p class="testimonial-text">"From my first interaction, I knew I was in good hands. Their cleaning team is thorough, punctual, and takes pride in their work. Highly recommend!"</p>
+            <div class="testimonial-author">James Peterson</div>
+            <div class="testimonial-role">Christiansburg, VA</div>
+        </div>
+        <div class="testimonial-card">
+            <div class="stars">★★★★★</div>
+            <p class="testimonial-text">"The virtual assistant services have cut my admin work in half. Professional, efficient, and always available. Best decision I made for my business!"</p>
+            <div class="testimonial-author">Emily Rodriguez</div>
+            <div class="testimonial-role">Radford, VA</div>
+        </div>
+        <div class="testimonial-card">
+            <div class="stars">★★★★★</div>
+            <p class="testimonial-text">"I was skeptical at first, but after my first service, I became a loyal customer. Handy Helper truly delivers on their promise of quality."</p>
+            <div class="testimonial-author">Michael Chen</div>
+            <div class="testimonial-role">Blacksburg, VA</div>
+        </div>
+        <div class="testimonial-card">
+            <div class="stars">★★★★★</div>
+            <p class="testimonial-text">"After a major move, Handy Helper helped coordinate everything perfectly. Their attention to detail and customer service are unmatched!"</p>
+            <div class="testimonial-author">Jessica Thompson</div>
+            <div class="testimonial-role">New River Valley, VA</div>
+        </div>
+        <div class="testimonial-card">
+            <div class="stars">★★★★★</div>
+            <p class="testimonial-text">"As a busy business owner, Handy Helper has become essential to my operations. They're responsive, reliable, and truly care about quality."</p>
+            <div class="testimonial-author">Robert Davis</div>
+            <div class="testimonial-role">Radford, VA</div>
+        </div>
+    </div>
+</div>
+
+<!-- Contact Form Section -->
+<div class="container contact-section" id="contact-form">
+    <h2 class="section-title">Get Your Free Quote</h2>
+    <p class="section-subtitle">Fill out the form below and we'll get back to you within 24 hours</p>
+    <div class="contact-container">
+        <form id="contactForm">
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="name">Full Name *</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Phone Number *</label>
+                    <input type="tel" id="phone" name="phone" required>
+                </div>
+            </div>
+            <div class="form-group">
+                <label for="email">Email Address *</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            <div class="form-group">
+                <label for="service">Service Interested In *</label>
+                <select id="service" name="service" required>
+                    <option value="">Select a service</option>
+                    <option value="cleaning">Cleaning Services</option>
+                    <option value="laundry">Laundry Services</option>
+                    <option value="errands">Errand Running</option>
+                    <option value="virtual">Virtual Assistant</option>
+                    <option value="multiple">Multiple Services</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="message">Tell Us About Your Needs *</label>
+                <textarea id="message" name="message" required></textarea>
+            </div>
+            <button type="submit" class="submit-btn">Get Your Free Quote</button>
+            <div class="form-message" id="formMessage"></div>
+        </form>
+    </div>
+</div>
+
+<!-- Contact Bar -->
+<section class="contact-bar">
+    <h2>Ready to take the load off?</h2>
+    <p>Licensed & Insured | Professional & Reliable Remote Support</p>
+    <div class="contact-info">
+        <a href="tel:5403912267">📞 540-391-2267</a>
+        <a href="mailto:handyhe1ps247@gmail.com">✉️ handyhe1ps247@gmail.com</a>
+        <a href="https://maps.google.com/?q=New+River+Valley+VA" target="_blank">📍 New River Valley, VA</a>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer>
+    <div class="footer-links">
+        <a href="#services">Services</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="tel:5403912267">Call Us</a>
+        <a href="mailto:handyhe1ps247@gmail.com">Email Us</a>
+    </div>
+    <div class="social-links">
+        <a href="https://facebook.com" target="_blank" title="Facebook"><i class="fab fa-facebook"></i></a>
+        <a href="https://instagram.com" target="_blank" title="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="https://twitter.com" target="_blank" title="Twitter"><i class="fab fa-twitter"></i></a>
+        <a href="https://linkedin.com" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+    </div>
+    <p style="margin-top: 20px;">&copy; 2026 Handy Helper Services, LLC. Serving Radford, VA & New River Valley. All rights reserved.</p>
+</footer>
+
+<!-- Scroll to Top Button -->
+<div class="scroll-to-top" id="scrollToTop">
+    ↑
+</div>
+
+<script>
+    // Form Submission
+    const contactForm = document.getElementById('contactForm');
+    const formMessage = document.getElementById('formMessage');
+
+    contactForm.addEventListener('submit', async function(e) {
+        e.preventDefault();
+
+        const formData = {
+            name: document.getElementById('name').value,
+            phone: document.getElementById('phone').value,
+            email: document.getElementById('email').value,
+            service: document.getElementById('service').value,
+            message: document.getElementById('message').value,
+            timestamp: new Date().toISOString()
+        };
+
+        // Simulate form submission (replace with actual backend endpoint)
+        try {
+            const submitBtn = this.querySelector('.submit-btn');
+            submitBtn.disabled = true;
+            submitBtn.textContent = 'Sending...';
+
+            // Here you would send to your backend/email service
+            // For demo, we simulate a successful submission
+            setTimeout(() => {
+                formMessage.textContent = '✓ Thank you! We\'ll be in touch within 24 hours.';
+                formMessage.classList.add('success');
+                formMessage.classList.remove('error');
+                contactForm.reset();
+                submitBtn.disabled = false;
+                submitBtn.textContent = 'Get Your Free Quote';
+
+                // Clear message after 5 seconds
+                setTimeout(() => {
+                    formMessage.textContent = '';
+                    formMessage.classList.remove('success');
+                }, 5000);
+            }, 1000);
+
+            console.log('Form Data:', formData);
+        } catch (error) {
+            formMessage.textContent = '✗ Error submitting form. Please try again.';
+            formMessage.classList.add('error');
+            formMessage.classList.remove('success');
+        }
+    });
+
+    // Scroll to Top Button
+    const scrollToTopBtn = document.getElementById('scrollToTop');
+
+    window.addEventListener('scroll', () => {
+        if (window.pageYOffset > 300) {
+            scrollToTopBtn.classList.add('active');
+        } else {
+            scrollToTopBtn.classList.remove('active');
+        }
+    });
+
+    scrollToTopBtn.addEventListener('click', () => {
+        window.scrollTo({
+            top: 0,
+            behavior: 'smooth'
+        });
+    });
+
+    // Mobile Menu Toggle
+    const hamburger = document.getElementById('hamburger');
+    const navLinks = document.querySelector('.nav-links');
+
+    hamburger.addEventListener('click', () => {
+        navLinks.style.display = navLinks.style.display === 'flex' ? 'none' : 'flex';
+        navLinks.style.position = 'absolute';
+        navLinks.style.top = '100%';
+        navLinks.style.left = '0';
+        navLinks.style.right = '0';
+        navLinks.style.backgroundColor = 'white';
+        navLinks.style.flexDirection = 'column';
+        navLinks.style.padding = '20px';
+        navLinks.style.boxShadow = '0 5px 10px rgba(0,0,0,0.1)';
+    });
+
+    // Close mobile menu when link is clicked
+    document.querySelectorAll('.nav-links a').forEach(link => {
+        link.addEventListener('click', () => {
+            navLinks.style.display = 'none';
+        });
+    });
+
+    // Smooth scroll for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function(e) {
+            e.preventDefault();
+            const target = document.querySelector(this.getAttribute('href'));
+            if (target) {
+                target.scrollIntoView({ behavior: 'smooth' });
+            }
+        });
+    });
+
+    // Phone number formatting
+    const phoneInput = document.getElementById('phone');
+    phoneInput.addEventListener('input', function(e) {
+        let value = e.target.value.replace(/\D/g, '');
+        if (value.length > 0) {
+            if (value.length <= 3) {
+                value = value;
+            } else if (value.length <= 6) {
+                value = '(' + value.slice(0, 3) + ') ' + value.slice(3);
+            } else {
+                value = '(' + value.slice(0, 3) + ') ' + value.slice(3, 6) + '-' + value.slice(6, 10);
+            }
+        }
+        e.target.value = value;
+    });
+</script>
+
+</body>
+</html>
